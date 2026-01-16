@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.header{
+    padding-top: 15px;
+    text-align: center;
+    background-color: #2e8b57;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+header a{
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    margin:  15px;
+    font-weight: bold;
+}
+.header a:hover{
+    text-decoration: underline;
+}
+body{
+    background-color: #eef2f3;
+}
+.banner{
+    text-align: center;
+    position: relative;
+}
+.banner-tag{
+    padding: 20px 40px;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 45%;
+    margin: 0 auto;
+    color: white;
+    position: absolute;
+    top: 30%;
+    right: 25%;
+}
+.banner-tag h2{
+    padding: 20px 0;
+}
+.banner-tag p{
+    padding: 10px 0 20px;
+}
+.about{
+    background-color: white;
+    margin: 24px 444px;
+    border: 1px solid #999;
+    padding: 35px;
+    height: 149px;
+}
+.famous{
+    background-color: white;
+    margin: 0 444px;
+    border: 1px solid #999;
+    padding: 35px;
+}
+.famous-content {
+    margin: 24px 110px;
+}
+.famous-content-item {
+    display: inline-block;
+    margin: 10px  10px;
+    text-align: center;
+    border: 1px solid #999;
+    width: 210px;
+    position: relative;
+    transition: 0.3s ease;
+}
+.famous-content-item:hover {
+    transform: scale(1.05);
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.1);
+}
+.famous-content-item:last-child {
+    display: inline-block;
+    margin: 10px  245px;
+    text-align: center;
+    border: 1px solid #999;
+    width: 210px;
+}
+.famous-content-item img{
+    width: 210px;
+}
+.hot{
+    background-color: #ffa500;
+    color: white;
+    width: 40px;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+}
+.price{
+    background-color: white;
+    margin: 20px 444px;
+    border: 1px solid #999;
+    padding: 35px;
+}
+.table{
+    margin: 10px 20px;
+    width: 95%;
+}
+.table tr:first-child{
+    background-color: #dff0ea;
+    font-size: 20px;
+}
+.table tr{
+    height: 38px;
+}
+table td{
+    text-align: center;
+}
+.book{
+    background-color: white;
+    margin: 20px 444px;
+    border: 1px solid #999;
+    padding: 35px;
+}
+.form{
+    margin: 15px 0 2px;
+}
+.form input{
+    margin: 6px 0;
+    height: 34px;
+    width: 100%;
+    padding: 0 7px;
+}
+.form input:last-child{
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    font-size: 16px;
+    height: 38px;
+    transition: 0.3s ease;
+}
+.form input:last-child:hover{
+    background-color: #246b45;
+    transform: translateY(-2px);
+
+}
+.footer{
+    color: white;
+    background-color: #2e8b57;
+    text-align: center;
+    line-height: 50px;
+    height: 50px;
+}

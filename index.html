@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css" />
+    <title>Khu Du Lịch Sinh Thái</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header-title">
+            <h1>🌿 DU LỊCH SINH THÁI</h1>
+            <nav>
+                <a href="#home">Trang chủ</a>
+                <a href="#tour">Tour</a>
+                <a href="#price">Bảng giá</a>
+                <a href="#book">Đặt tour</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="banner" id="home">
+            <img src="./banner.jpg" alt="ảnh" style="width: 100%; height: 297px;" />
+            <div class="banner-tag">
+                <h2>Khám phá thiên nhiên - Trải nghiệm xanh</h2>
+                <p>Hành trình thư giẵn & bảo vệ môi trường</p>
+            </div>
+        </section>
+        <section class="about">
+            <h2 style="margin-bottom: 15px; color: #2e8b57;">📘 Giới thiệu</h2>
+            <p style="margin-top: 15px;">Khu du lịch sinh thái mang đến không gian thiên nhiên trong lành phù hợp cho nghỉ dưỡng, dã ngoại và trải nghiệm cuộc sống xanh</p>
+        </section>
+        <section class="famous" id="tour">
+            <div class="famous-title">
+                <h2 style="color: #2e8b57;">🏕️ Các tour nổi bật</h2>
+            </div>
+            <div class="famous-content">
+                <div class="famous-content-item">
+                    <img src="./first tour.jpg" alt="anh1">
+                    <h3>Rừng nguyên sinh</h3>
+                    <p>2 ngày 1 đêm</p>
+                    <div class="hot">Hot</div>
+                </div>
+                <div class="famous-content-item">
+                    <img src="./second tour.jpg" height="140px" alt="anh1">
+                    <h3>Suối & thác nước</h3>
+                    <p>1 ngày</p>
+                </div>
+                <div class="famous-content-item">
+                    <img src="./third tour.jpg" height="140px" alt="anh1">
+                    <h3>Cắm trại sinh thái</h3>
+                    <p>3 ngày 2 đêm</p>
+                    <div class="hot">New</div>
+                </div>
+                <div class="famous-content-item">
+                    <img src="./forth tour.jpg" alt="anh1">
+                    <h3>Vườn trái cây</h3>
+                    <p>Trong ngày</p>
+                </div>
+            </div>
+        </section>
+        <section class="price" id="price">
+            <h2 style="color: #2e8b57;">💰 Bảng giá tour</h2>
+            <table class="table" border="1" cellspacing="0" cellpadding="10">
+                <tr>
+                    <th>Tên tour</th>
+                    <th>Thời gian</th>
+                    <th>Giá tiền</th>
+                </tr>
+                <tr>
+                    <td>Rừng nguyên sinh</td>
+                    <td>2N1Đ</td>
+                    <td>1.200.000đ</td>
+                </tr>
+                <tr>
+                    <td>Cắm trại sinh thái</td>
+                    <td>3N2Đ</td>
+                    <td>1.800.000đ</td>
+                </tr>
+            </table>
+        </section>
+        <section class="book" id="book">
+            <h2 style="color: #2e8b57;">📝 Đặt tour</h2>
+            <form class="form">
+                <input type="text" id="name" name="name" placeholder="Họ và tên" />
+                <br />
+                <input type="tel" id="tel" name="tel" placeholder="Số điện thoại" pattern="0(0-9){9}" />
+                <br />
+                <input type="text" id="nametour" name="nametour" placeholder="Tên tour" />
+                <br />
+                <input type="submit" value="Gửi Đăng Kí">
+            </form>
+        </section>
+    </main>
+    <footer class="footer"
+        <p>&copy; 2026 Khu Du Lịch Sinh Thái</p>
+    </footer>
+</body>
+</html>
